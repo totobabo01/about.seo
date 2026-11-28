@@ -15,6 +15,14 @@
     "intro.cta": { ko: "프로젝트 보기", en: "View projects" },
 
     "about.title": { ko: "개발자로서의 강점", en: "Strengths as a developer" },
+    "about.desc": {
+      ko: "요청이 들어와 응답이 나가기까지, 전체 흐름을 먼저 확인합니다.",
+      en: "From the moment a request arrives until its response leaves, I check the whole flow first.",
+    },
+    "exp.desc": {
+      ko: "인턴십과 백엔드 교육 과정에서 쌓아 온 경험입니다.",
+      en: "Experience built through an internship and a backend program.",
+    },
     "skills.title": { ko: "기술 스택", en: "Tech stack" },
     "skills.desc": {
       ko: "팀 프로젝트와 교육 과정에서 직접 사용한 기술입니다.",

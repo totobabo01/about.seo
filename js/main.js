@@ -41,19 +41,22 @@ document.addEventListener("DOMContentLoaded", () => {
       .join("");
 
     /* ---------- About ---------- */
-    $("aboutIntro").innerHTML = P.about.intro.map((p) => `<p>${e(L(p))}</p>`).join("");
+    $("aboutLead").textContent = L(P.about.intro[0]);
+    $("aboutSub").textContent = L(P.about.intro[1]);
     $("strengths").innerHTML = P.about.strengths
       .map(
         (s, i) => `
-        <article class="strength reveal" style="transition-delay:${i * 90}ms">
-          <div class="strength__top">
-            <span class="strength__icon">${ICONS[s.icon] || ""}</span>
-            <span class="strength__num">0${i + 1}</span>
+        <li class="strength-row reveal" style="transition-delay:${i * 90}ms">
+          <div class="strength-row__meta">
+            <span class="strength-row__num">0${i + 1}</span>
+            <span class="strength-row__icon">${ICONS[s.icon] || ""}</span>
           </div>
-          <h3 class="strength__title">${e(L(s.title))}</h3>
-          <p class="strength__desc">${e(L(s.description))}</p>
-          <p class="strength__evidence">${e(L(s.evidence))}</p>
-        </article>`
+          <h3 class="strength-row__title">${e(L(s.title))}</h3>
+          <div class="strength-row__body">
+            <p>${e(L(s.description))}</p>
+            <span class="strength-row__evidence">${e(L(s.evidence))}</span>
+          </div>
+        </li>`
       )
       .join("");
 

@@ -6,7 +6,7 @@
 window.PROFILE = {
   name: { ko: "장현서", en: "Hyeonseo Jang" },
   /** 히어로 대형 마키 문구 */
-  marquee: "Hyeonseo Jang — 장현서 — ",
+  marquee: "Hyeonseo Jang — Hyeonseo Jang — ",
   email: "totobabo01@gmail.com",
   github: "https://github.com/totobabo01",
   source: "https://github.com/totobabo01/about.seo",
