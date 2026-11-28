@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Project | 장현서</title>
+  <meta name="theme-color" content="#1c1d20" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body class="page-detail">
+  <div class="curtain" id="curtain" aria-hidden="true"><span class="curtain__label" id="curtainLabel"></span></div>
+
+  <!-- ===== Header ===== -->
+  <header class="header is-solid" id="header">
+    <div class="container header__inner">
+      <a href="index.html#home" class="logo" aria-label="Home">
+        <span class="logo__mark">JH</span>
+        <span class="logo__text" data-name>장현서</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Main">
+        <p class="nav__label" data-i18n="menu.label">Navigation</p>
+        <a href="index.html#about" class="nav__link">About</a>
+        <a href="index.html#skills" class="nav__link">Skills</a>
+        <a href="index.html#projects" class="nav__link is-active">Projects</a>
+        <a href="index.html#experience" class="nav__link">Experience</a>
+        <a href="index.html#contact" class="nav__link">Contact</a>
+        <div class="nav__foot">
+          <a href="#" data-link="github" target="_blank" rel="noopener">GitHub</a>
+          <a href="#" data-link="email">Email</a>
+        </div>
+      </nav>
+      <div class="header__tools">
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" data-lang-btn="ko">KO</button>
+          <button type="button" data-lang-btn="en">EN</button>
+        </div>
+        <button class="nav-toggle" id="navToggle" data-i18n-aria="menu.open" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="detail" id="detail"></main>
+
+  <footer class="footer footer--dark">
+    <div class="container footer__inner">
+      <div class="footer__meta">
+        <div><small data-i18n="footer.version">Version</small><span>© <span data-year></span> Edition</span></div>
+        <div><small data-i18n="footer.time">Local time</small><span data-clock>--:-- KST</span></div>
+      </div>
+      <div class="footer__meta">
+        <div>
+          <small data-i18n="footer.socials">Links</small>
+          <span class="footer__links">
+            <a href="#" data-link="github" target="_blank" rel="noopener">GitHub</a>
+            <a href="#" data-link="source" target="_blank" rel="noopener" data-i18n="footer.source">Source</a>
+            <a href="index.html#projects" data-i18n="detail.back">프로젝트 목록</a>
+          </span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/data/profile.js"></script>
+  <script src="js/data/projects.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/project.js"></script>
+</body>
+</html>

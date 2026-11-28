@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>장현서 · Hyeonseo Jang | Backend Developer</title>
+  <meta name="description" content="문제의 원인을 끝까지 추적하는 백엔드 개발자 장현서의 포트폴리오입니다. Java · Spring Boot" />
+  <meta name="theme-color" content="#1c1d20" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="장현서 · Hyeonseo Jang | Backend Developer" />
+  <meta property="og:description" content="문제의 원인을 끝까지 추적하는 백엔드 개발자, 장현서입니다." />
+  <meta property="og:image" content="assets/profile.jpg" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" as="image" href="assets/profile.jpg" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      if (!sessionStorage.getItem("intro-seen") && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.documentElement.classList.add("show-preloader");
+      }
+    } catch (_) {}
+  </script>
+</head>
+<body class="page-home">
+  <!-- ===== Preloader (세션당 1회) ===== -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <p class="preloader__word"><span class="preloader__dot"></span><span id="preloaderWord">Hello</span></p>
+    <svg class="preloader__curve" viewBox="0 0 1000 100" preserveAspectRatio="none"><path d="M0 0 H1000 V0 Q500 100 0 0 Z" /></svg>
+  </div>
+
+  <!-- ===== Page transition ===== -->
+  <div class="curtain" id="curtain" aria-hidden="true"><span class="curtain__label" id="curtainLabel"></span></div>
+
+  <!-- ===== Project hover cursor ===== -->
+  <div class="cursor-view" id="cursorView" aria-hidden="true"><span data-i18n="projects.view">보기</span></div>
+
+  <!-- ===== Header ===== -->
+  <header class="header header--overlay" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo" aria-label="Home">
+        <span class="logo__mark">JH</span>
+        <span class="logo__text" data-name>장현서</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Main">
+        <p class="nav__label" data-i18n="menu.label">Navigation</p>
+        <a href="#about" class="nav__link" data-section="about">About</a>
+        <a href="#skills" class="nav__link" data-section="skills">Skills</a>
+        <a href="#projects" class="nav__link" data-section="projects">Projects</a>
+        <a href="#experience" class="nav__link" data-section="experience">Experience</a>
+        <a href="#contact" class="nav__link" data-section="contact">Contact</a>
+        <div class="nav__foot">
+          <a href="#" data-link="github" target="_blank" rel="noopener">GitHub</a>
+          <a href="#" data-link="email">Email</a>
+        </div>
+      </nav>
+      <div class="header__tools">
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" data-lang-btn="ko">KO</button>
+          <button type="button" data-lang-btn="en">EN</button>
+        </div>
+        <button class="nav-toggle" id="navToggle" data-i18n-aria="menu.open" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Home: Hero ===== -->
+    <section class="hero" id="home">
+      <div class="hero__photo">
+        <img src="assets/profile.jpg" alt="장현서 프로필 사진" width="1024" height="1280" fetchpriority="high" />
+      </div>
+
+      <div class="hero__badge">
+        <p><span data-i18n="hero.based">활동 지역</span><br /><span data-i18n="hero.location">대한민국</span></p>
+        <span class="hero__globe" data-icon="globe"></span>
+      </div>
+
+      <div class="hero__role">
+        <span class="hero__arrow" data-icon="arrowDownRight"></span>
+        <p><span data-i18n="hero.role1">Backend Developer</span><br /><span data-i18n="hero.role2">Java · Spring Boot</span></p>
+      </div>
+
+      <div class="hero__marquee" aria-hidden="true">
+        <div class="hero__track" id="heroTrack">
+          <span class="hero__name" data-marquee></span><span class="hero__name" data-marquee></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Home: Statement ===== -->
+    <section class="intro" id="intro">
+      <div class="container intro__inner">
+        <div class="intro__main">
+          <p class="eyebrow" id="heroEyebrow"></p>
+          <h1 class="intro__title" id="heroTitle"></h1>
+        </div>
+        <div class="intro__side">
+          <p class="intro__desc reveal" id="heroDesc"></p>
+          <div class="intro__actions reveal">
+            <a href="#projects" class="circle-btn" data-magnetic>
+              <span class="circle-btn__fill"></span>
+              <span class="circle-btn__text" data-i18n="intro.cta">프로젝트 보기</span>
+            </a>
+            <a href="#" class="btn btn--ghost" data-link="github" target="_blank" rel="noopener" data-magnetic>
+              <span data-icon="github"></span> GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <aside class="hero__card reveal" aria-label="Profile">
+          <div class="trace">
+            <div class="trace__head">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="trace__label">debugging-flow</span>
+            </div>
+            <ol class="trace__steps" id="traceSteps"></ol>
+          </div>
+          <dl class="facts" id="heroFacts"></dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__eyebrow">About Me</p>
+          <h2 class="section__title" data-i18n="about.title">개발자로서의 강점</h2>
+        </div>
+        <div class="about__intro reveal" id="aboutIntro"></div>
+        <div class="strengths" id="strengths"></div>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section class="section section--alt" id="skills">
+      <div class="ticker" aria-hidden="true"><div class="ticker__track" id="skillTicker"></div></div>
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__eyebrow">Tech Skills</p>
+          <h2 class="section__title" data-i18n="skills.title">기술 스택</h2>
+          <p class="section__desc" data-i18n="skills.desc"></p>
+        </div>
+        <div class="skills" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__eyebrow">Projects</p>
+          <h2 class="section__title" data-i18n="projects.title">팀 프로젝트</h2>
+          <p class="section__desc" data-i18n="projects.desc"></p>
+        </div>
+        <div class="projects" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__eyebrow">Experience</p>
+          <h2 class="section__title" data-i18n="exp.title">경험</h2>
+        </div>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="contact__head reveal">
+          <p class="section__eyebrow">Contact</p>
+          <h2 class="contact__title">
+            <span class="contact__avatar"><img src="assets/profile.jpg" alt="" loading="lazy" /></span>
+            <span data-i18n="contact.title1">함께 일할</span><br />
+            <span data-i18n="contact.title2">기회를 기다립니다</span>
+          </h2>
+          <p class="contact__desc" data-i18n="contact.desc">편하게 연락 주세요.</p>
+        </div>
+
+        <div class="contact__divider">
+          <div class="contact__cta">
+            <a href="#" class="circle-btn circle-btn--accent" data-link="email" data-magnetic>
+              <span class="circle-btn__fill"></span>
+              <span class="circle-btn__text" data-i18n="contact.cta">메일 보내기</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact__links reveal">
+          <a class="contact__card" data-link="email" href="#">
+            <span class="contact__icon" data-icon="mail"></span>
+            <span><strong>Email</strong><small data-text="email"></small></span>
+          </a>
+          <a class="contact__card" data-link="github" href="#" target="_blank" rel="noopener">
+            <span class="contact__icon" data-icon="github"></span>
+            <span><strong>GitHub</strong><small data-text="github"></small></span>
+          </a>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <div class="container footer__inner">
+          <div class="footer__meta">
+            <div><small data-i18n="footer.version">Version</small><span>© <span data-year></span> Edition</span></div>
+            <div><small data-i18n="footer.time">Local time</small><span data-clock>--:-- KST</span></div>
+          </div>
+          <div class="footer__meta">
+            <div>
+              <small data-i18n="footer.socials">Links</small>
+              <span class="footer__links">
+                <a href="#" data-link="github" target="_blank" rel="noopener">GitHub</a>
+                <a href="#" data-link="source" target="_blank" rel="noopener" data-i18n="footer.source">Source</a>
+                <a href="#home" data-i18n="footer.top">맨 위로 ↑</a>
+              </span>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/data/profile.js"></script>
+  <script src="js/data/skills.js"></script>
+  <script src="js/data/projects.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
