@@ -950,22 +950,65 @@ html.show-preloader .hero__marquee { animation-delay: 0.35s; }
 .detail__empty p { color: var(--muted); }
 
 /* =========================================================
-   Dark frame — 안쪽 카드(스킬 · 프로젝트 · 경험)는 기존 밝은 디자인 유지
+   Dark cards — 카드 구조는 유지하고 배경과 어우러지는 톤으로
    ========================================================= */
+:root {
+  --card: rgba(255, 255, 255, 0.045);
+  --card-hover: rgba(255, 255, 255, 0.07);
+  --card-line: rgba(255, 255, 255, 0.1);
+  --card-line-strong: rgba(255, 255, 255, 0.28);
+  --card-text-2: rgba(255, 255, 255, 0.74);
+  --accent-tint: rgba(51, 85, 255, 0.18);
+}
+
 .skill-group,
 .project-card,
 .timeline__body,
+.hero__card,
 .meta__item,
 .feature-list li,
-.case { color: var(--text); }
-.project-card { border-color: transparent; }
-.project-card:hover { border-color: transparent; box-shadow: 0 24px 50px -20px rgba(0, 0, 0, 0.6); }
-.skill-group { border-color: transparent; }
+.case {
+  background: var(--card);
+  border: 1px solid var(--card-line);
+  color: #fff;
+}
+.badge { background: var(--accent-tint); color: var(--accent-light); }
+.badge--soft { background: transparent; border: 1px solid var(--card-line); color: #fff; }
+.tags li { background: rgba(255, 255, 255, 0.05); border-color: var(--card-line); color: var(--card-text-2); }
+.tags .tags__more { color: var(--on-dark-muted); }
 
+/* Hero card */
+.facts dt { color: var(--on-dark-muted); }
+.facts__row { border-bottom-color: var(--card-line); }
+
+/* Skills */
+.skill-group { transition: border-color 0.3s, background 0.3s, opacity 0.9s var(--ease-out), transform 0.9s var(--ease-out); }
+.skill-group:hover { background: var(--card-hover); border-color: var(--card-line-strong); }
+.skill-group__title { color: var(--on-dark-muted); }
+.skill { background: rgba(255, 255, 255, 0.03); border-color: var(--card-line); color: #fff; }
+.skill:hover { border-color: var(--card-line-strong); }
+.skill__icon { width: 28px; height: 28px; border-radius: 7px; background: #fff; }
+.skill__img { width: 18px; height: 18px; }
+.skill__mono { min-width: 28px; height: 28px; background: #fff; color: var(--accent-ink); }
+
+/* Projects */
+.project-card:hover { background: var(--card-hover); border-color: var(--card-line-strong); box-shadow: 0 24px 50px -20px rgba(0, 0, 0, 0.7); }
+.project-card__period { color: var(--on-dark-muted); }
+.project-card__service { color: var(--card-text-2); }
+.project-card__highlight { background: rgba(255, 255, 255, 0.05); border-left-color: var(--accent-light); }
+.project-card__label { color: var(--accent-light); }
+.project-card__foot { border-top-color: var(--card-line); color: var(--on-dark-muted); }
+.project-card__more { color: var(--accent-light); }
+
+/* Experience */
 .timeline::before { background: var(--on-dark-line); }
-.timeline__item::before { background: var(--dark-2); }
+.timeline__item::before { background: var(--dark-2); border-color: var(--accent-light); }
 .timeline__meta time { color: rgba(255, 255, 255, 0.82); }
-.timeline__body { border-color: transparent; }
+.timeline__title { color: var(--accent-light); }
+.timeline__points li { color: var(--card-text-2); }
+.timeline__points li::before { background: rgba(255, 255, 255, 0.3); }
+.timeline__links a { background: var(--accent-tint); color: var(--accent-light); }
+.timeline__links a:hover { background: var(--accent); color: #fff; }
 
 /* 상세 페이지 */
 .page-detail { background: var(--dark); }
@@ -979,10 +1022,24 @@ html.show-preloader .hero__marquee { animation-delay: 0.35s; }
 .detail__h2 small,
 .detail__lead { color: var(--on-dark-muted); }
 .detail__lead { margin-top: 0; }
-.meta__item { background: var(--surface); border-color: transparent; }
-.feature-list li { background: var(--surface); }
+.meta__item dt { color: var(--on-dark-muted); }
+.feature-list svg { color: var(--accent-light); }
 .page-detail .tags--lg li { background: transparent; border-color: var(--on-dark-line); color: #fff; }
-.case { border-color: transparent; }
+.case__num { background: #fff; color: var(--text); }
+.case__context { color: var(--card-text-2); }
+.case__formula { background: rgba(255, 255, 255, 0.05); border-color: var(--card-line); color: var(--card-text-2); }
+.step + .step { border-top-color: var(--card-line); }
+.step__body { color: var(--card-text-2); }
+.step--problem .step__label { color: #f87171; background: rgba(220, 38, 38, 0.16); }
+.step--cause .step__label { color: #fbbf24; background: rgba(217, 119, 6, 0.16); }
+.step--solution .step__label { color: var(--accent-light); background: var(--accent-tint); }
+.step--result .step__label { color: #34d399; background: rgba(5, 150, 105, 0.18); }
+.flow li { background: var(--accent-tint); color: var(--accent-light); }
+.flow li:not(:last-child)::after { color: var(--on-dark-muted); }
+.compare__item--before { background: rgba(255, 255, 255, 0.05); color: var(--card-text-2); }
+.compare__item--before span { color: var(--on-dark-muted); }
+.compare__item--after { background: rgba(5, 150, 105, 0.14); color: #a7f3d0; }
+.compare__item--after span { color: #34d399; }
 .pager__link { border-color: var(--on-dark-line); color: #fff; }
 .pager__link small { color: var(--on-dark-muted); }
 .pager__link:hover { background: #fff; border-color: #fff; color: var(--text); }
