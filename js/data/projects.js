@@ -2,7 +2,7 @@
  * 프로젝트 데이터 (한/영)
  * 출처: 장현서_이포넷_입사지원서_프로젝트수행내역.pdf
  *
- * github : 프로젝트 저장소 주소. 비어 있으면 GitHub 프로필로 연결됩니다.
+ * github : 프로젝트 저장소 주소 (비어 있으면 GitHub 프로필로 연결)
  * image  : 대표 이미지 (Unsplash License — 무료, 출처 표기 불필요)
  *          findex https://unsplash.com/photos/VM_6EtTAfDQ
  *          monew  https://unsplash.com/photos/1RVduxIDdY4
@@ -148,7 +148,7 @@ window.PROJECTS = [
       { ko: "사용자 논리 삭제 및 물리 삭제", en: "Soft and hard deletion of users" },
       { ko: "사용자 삭제 배치 처리 및 테스트 코드 작성", en: "Batch user deletion and test code" },
     ],
-    github: "",
+    github: "https://github.com/sb13-part3-team03/sb13-monew-team03",
     cases: [
       {
         title: { ko: "사용자 탈퇴 시 연관 데이터 삭제 문제 해결", en: "Deleting related data when a user withdraws" },
@@ -276,7 +276,7 @@ window.PROJECTS = [
       { ko: "사용자 정보 조회 및 커서 기반 페이지네이션", en: "User lookup with cursor-based pagination" },
       { ko: "Flyway 데이터베이스 마이그레이션 및 테스트 코드 작성", en: "Flyway migrations and test code" },
     ],
-    github: "",
+    github: "https://github.com/chaewon021734/sb13-Style_My_Closet-team04",
     cases: [
       {
         title: {
