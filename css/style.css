@@ -991,14 +991,18 @@ html.show-preloader .hero__marquee { animation-delay: 0.35s; }
 .skill__img { width: 18px; height: 18px; }
 .skill__mono { min-width: 28px; height: 28px; background: #fff; color: var(--accent-ink); }
 
-/* Projects */
-.project-card:hover { background: var(--card-hover); border-color: var(--card-line-strong); box-shadow: 0 24px 50px -20px rgba(0, 0, 0, 0.7); }
-.project-card__period { color: var(--on-dark-muted); }
-.project-card__service { color: var(--card-text-2); }
-.project-card__highlight { background: rgba(255, 255, 255, 0.05); border-left-color: var(--accent-light); }
-.project-card__label { color: var(--accent-light); }
-.project-card__foot { border-top-color: var(--card-line); color: var(--on-dark-muted); }
-.project-card__more { color: var(--accent-light); }
+/* Projects — 팀 프로젝트 카드만 흰색 유지 */
+.project-card { background: var(--surface); border-color: transparent; color: var(--text); }
+.project-card:hover { background: var(--surface); border-color: transparent; box-shadow: 0 28px 60px -24px rgba(0, 0, 0, 0.8); }
+.project-card .badge { background: var(--accent-soft); color: var(--accent-ink); }
+.project-card .tags li { background: var(--bg-alt); border-color: var(--border); color: var(--text-2); }
+.project-card .tags .tags__more { color: var(--muted); }
+.project-card__period { color: var(--muted); }
+.project-card__service { color: var(--text-2); }
+.project-card__highlight { background: var(--bg-alt); border-left-color: var(--accent); }
+.project-card__label { color: var(--accent); }
+.project-card__foot { border-top-color: var(--border); color: var(--muted); }
+.project-card__more { color: var(--accent); }
 
 /* Experience */
 .timeline::before { background: var(--on-dark-line); }
