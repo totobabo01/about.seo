@@ -80,7 +80,13 @@
 
     "menu.open": { ko: "메뉴 열기", en: "Open menu" },
     "menu.close": { ko: "메뉴 닫기", en: "Close menu" },
-    "menu.label": { ko: "Navigation", en: "Navigation" },
+    "menu.label": { ko: "메뉴", en: "Navigation" },
+    "nav.about": { ko: "소개", en: "About" },
+    "nav.skills": { ko: "기술", en: "Skills" },
+    "nav.projects": { ko: "프로젝트", en: "Projects" },
+    "nav.experience": { ko: "경험", en: "Experience" },
+    "nav.contact": { ko: "연락처", en: "Contact" },
+    "nav.email": { ko: "이메일", en: "Email" },
   };
 
   const SUPPORTED = ["ko", "en"];
